@@ -1,0 +1,221 @@
+/* ═══════════════════════════════════════════════════════════
+   PODCAST CTA
+   ═══════════════════════════════════════════════════════════ */
+
+.pcta-section {
+  position: relative;
+  background: var(--brand-primary);
+  padding: 88px 0;
+  overflow: hidden;
+}
+
+.pcta-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 90% 50%, rgba(200,169,110,0.1) 0%, transparent 55%),
+    radial-gradient(ellipse at 5% 20%, rgba(255,255,255,0.04) 0%, transparent 50%);
+}
+
+.pcta-inner {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+/* ── Left Content ─────────────────────────────────────────── */
+.pcta-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.pcta-icon {
+  width: 56px;
+  height: 56px;
+  background: rgba(200,169,110,0.15);
+  border: 1px solid rgba(200,169,110,0.3);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--brand-accent);
+  margin-bottom: 20px;
+}
+
+.pcta-label {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--brand-accent);
+  margin-bottom: 14px;
+}
+
+.pcta-content h2 {
+  font-family: var(--serif);
+  font-size: 3rem;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.1;
+  margin-bottom: 18px;
+}
+
+.pcta-content p {
+  font-family: var(--sans);
+  font-size: 15px;
+  color: rgba(255,255,255,0.65);
+  line-height: 1.8;
+  margin-bottom: 32px;
+  max-width: 440px;
+}
+
+.pcta-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.pcta-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--brand-accent);
+  color: var(--brand-primary);
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 700;
+  padding: 14px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.pcta-btn-primary:hover {
+  background: #b8924a;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+}
+
+.pcta-btn-ghost {
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 600;
+  color: rgba(255,255,255,0.75);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255,255,255,0.3);
+  padding-bottom: 2px;
+  transition: all 0.2s ease;
+}
+
+.pcta-btn-ghost:hover {
+  color: #fff;
+  border-color: rgba(255,255,255,0.7);
+}
+
+/* ── Right Perks ──────────────────────────────────────────── */
+.pcta-perks {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 12px;
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.pcta-perks-title {
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  color: rgba(255,255,255,0.4);
+  margin: 0;
+}
+
+.pcta-perks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.pcta-perk-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+  font-family: var(--sans);
+  font-size: 14px;
+  color: rgba(255,255,255,0.85);
+  transition: color 0.2s ease;
+}
+
+.pcta-perk-item:first-child { border-top: 1px solid rgba(255,255,255,0.07); }
+.pcta-perk-item:hover { color: #fff; }
+
+.pcta-perk-icon {
+  color: var(--brand-accent);
+  flex-shrink: 0;
+}
+
+/* Social Proof */
+.pcta-social-proof {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-top: 4px;
+}
+
+.pcta-avatars {
+  display: flex;
+  flex-direction: row;
+}
+
+.pcta-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top;
+  border: 2px solid var(--brand-primary);
+  margin-left: -10px;
+  flex-shrink: 0;
+}
+
+.pcta-avatar:first-child { margin-left: 0; }
+
+.pcta-social-proof p {
+  font-family: var(--sans);
+  font-size: 12px;
+  color: rgba(255,255,255,0.55);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.pcta-social-proof strong {
+  color: rgba(255,255,255,0.85);
+}
+
+/* ── Responsive ───────────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .pcta-inner {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .pcta-content h2 { font-size: 2.4rem; }
+}
+
+@media (max-width: 600px) {
+  .pcta-content h2 { font-size: 2rem; }
+  .pcta-perks { padding: 24px 20px; }
+  .pcta-actions { flex-direction: column; align-items: flex-start; }
+  .pcta-btn-primary { width: 100%; justify-content: center; }
+}

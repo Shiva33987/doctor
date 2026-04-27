@@ -1,0 +1,116 @@
+.branding-services {
+  background: #fff;
+  padding: 5rem 0;
+}
+
+.services-header {
+  margin-bottom: 3.5rem;
+  border-top: 2px solid var(--brand-accent);
+  padding-top: 2rem;
+  max-width: 580px;
+}
+
+.services-header h2 {
+  font-size: 2.2rem;
+  color: var(--brand-primary);
+  margin-bottom: 0.85rem;
+  font-family: var(--serif);
+}
+
+.services-header p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.service-card {
+  background: #fff;
+  padding: 2.5rem;
+  border: 1px solid #eee;
+  transition: var(--transition);
+  border-radius: 2px;
+}
+
+.service-card:hover {
+  border-color: var(--brand-accent);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.06);
+}
+
+.service-icon {
+  width: 28px;
+  height: 28px;
+  color: var(--brand-primary);
+  margin-bottom: 1.5rem;
+}
+
+.service-icon.gold {
+  color: var(--brand-accent);
+}
+
+.service-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: var(--brand-primary);
+  font-family: var(--serif);
+  line-height: 1.3;
+}
+
+.service-card p {
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+
+.service-list {
+  margin-top: 1.5rem;
+  list-style: none;
+  padding: 0;
+}
+
+.service-list li {
+  font-size: 0.85rem;
+  color: var(--text-dark);
+  margin-bottom: 0.6rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.service-list li::before {
+  content: "✓";
+  color: var(--brand-accent);
+  font-weight: 700;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+}
+
+/* Dark card */
+.service-card.dark {
+  background: var(--brand-primary);
+  border-color: var(--brand-primary);
+}
+
+.service-card.dark:hover {
+  border-color: var(--brand-primary);
+  box-shadow: 0 8px 28px rgba(0, 26, 51, 0.25);
+}
+
+.service-card.dark h3 {
+  color: #fff;
+}
+
+.service-card.dark p {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+@media (max-width: 768px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}

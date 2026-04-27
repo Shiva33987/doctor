@@ -1,0 +1,192 @@
+/* ═══════════════════════════════════════════════════════════
+   PODCAST STATS & REVIEWS
+   ═══════════════════════════════════════════════════════════ */
+
+.ps-section {
+  position: relative;
+  background: #fff;
+  padding: 88px 0;
+  overflow: hidden;
+}
+
+.ps-bg {
+  display: none;
+}
+
+/* ── Stats Row ────────────────────────────────────────────── */
+.ps-stats-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  border: 1px solid #e8eaf0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f7f8fc;
+}
+
+.ps-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 32px 24px;
+  border-right: 1px solid #e8eaf0;
+  gap: 6px;
+}
+
+.ps-stat:last-child { border-right: none; }
+
+.ps-stat-value {
+  font-family: var(--serif);
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: var(--brand-primary);
+  line-height: 1;
+}
+
+.ps-stat-label {
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--brand-primary);
+  letter-spacing: 0.3px;
+}
+
+.ps-stat-desc {
+  font-family: var(--sans);
+  font-size: 11px;
+  color: var(--text-muted);
+  letter-spacing: 0.3px;
+}
+
+/* ── Divider ──────────────────────────────────────────────── */
+.ps-divider {
+  position: relative;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(200,169,110,0.5) 20%,
+    var(--brand-accent) 50%,
+    rgba(200,169,110,0.5) 80%,
+    transparent 100%
+  );
+  margin: 64px 0 56px;
+}
+
+/* ── Quotes ───────────────────────────────────────────────── */
+.ps-quotes-header {
+  position: relative;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.ps-label {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--brand-accent);
+  margin-bottom: 12px;
+}
+
+.ps-quotes-header h2 {
+  font-family: var(--serif);
+  font-size: 2.4rem;
+  color: var(--brand-primary);
+  line-height: 1.15;
+  margin: 0;
+}
+
+.ps-quotes-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.ps-quote-card {
+  background: #f7f8fc;
+  border: 1px solid #e8eaf0;
+  border-radius: 12px;
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  transition: all 0.3s ease;
+}
+
+.ps-quote-card:hover {
+  background: #fff;
+  border-color: var(--brand-accent);
+  transform: translateY(-4px);
+  box-shadow: 0 16px 48px rgba(42,63,143,0.08);
+}
+
+.ps-quote-mark {
+  font-family: var(--serif);
+  font-size: 64px;
+  color: var(--brand-accent);
+  line-height: 0.5;
+  opacity: 0.4;
+}
+
+.ps-quote-card p {
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  font-style: italic;
+  color: var(--brand-primary);
+  line-height: 1.65;
+  margin: 0;
+  flex: 1;
+}
+
+.ps-quote-author {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.ps-quote-author img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top;
+  border: 2px solid #e8eaf0;
+  flex-shrink: 0;
+}
+
+.ps-quote-author strong {
+  display: block;
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--brand-primary);
+  margin-bottom: 2px;
+}
+
+.ps-quote-author span {
+  font-family: var(--sans);
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* ── Responsive ───────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .ps-stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .ps-stat { border-bottom: 1px solid #e8eaf0; }
+  .ps-stat:nth-child(2) { border-right: none; }
+  .ps-quotes-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+  .ps-stats-grid { grid-template-columns: 1fr 1fr; }
+  .ps-quotes-header h2 { font-size: 1.8rem; }
+  .ps-quote-card { padding: 24px 20px; }
+}
