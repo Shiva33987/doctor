@@ -26,16 +26,43 @@
 .navbar-logo {
   text-decoration: none;
   flex-shrink: 0;
+  display: flex;
+  align-items: center;
 }
 
-.logo-wordmark {
-  font-family: 'Times New Roman', Times, Georgia, serif;
-  font-size: 26px;
+.logo-text-stack {
+  display: flex;
+  flex-direction: column;
+  line-height: 0.95;
+}
+
+.logo-text-top {
+  font-family: 'Inter', -apple-system, system-ui, sans-serif;
+  font-size: 14.5px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  color: #1e2f6e;
+  text-transform: uppercase;
+  transition: color 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.logo-text-bottom {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 18px;
   font-weight: 700;
   font-style: italic;
-  color: #2a3f8f;
-  letter-spacing: 0.2px;
-  line-height: 1;
+  letter-spacing: 0.5px;
+  color: #c58d4a;
+  margin-top: 1px;
+  transition: color 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.navbar-logo:hover .logo-text-top {
+  color: #c58d4a;
+}
+
+.navbar-logo:hover .logo-text-bottom {
+  color: #1e2f6e;
 }
 
 /* ── Navigation Menu ──────────────────────────────────────── */

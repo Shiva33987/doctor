@@ -33,14 +33,44 @@
   gap: 20px;
 }
 
-.footer-logo {
-  font-family: 'Times New Roman', Times, Georgia, serif;
-  font-size: 24px;
+.footer-logo-link {
+  text-decoration: none;
+  display: inline-block;
+}
+
+.footer-logo-text-stack {
+  display: flex;
+  flex-direction: column;
+  line-height: 0.95;
+}
+
+.footer-logo-text-top {
+  font-family: 'Inter', -apple-system, system-ui, sans-serif;
+  font-size: 14.5px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  color: #ffffff;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+
+.footer-logo-text-bottom {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 18px;
   font-weight: 700;
   font-style: italic;
-  color: #fff;
-  letter-spacing: 0.2px;
-  line-height: 1;
+  letter-spacing: 0.5px;
+  color: var(--brand-accent);
+  margin-top: 1px;
+  transition: color 0.3s ease;
+}
+
+.footer-logo-link:hover .footer-logo-text-top {
+  color: var(--brand-accent);
+}
+
+.footer-logo-link:hover .footer-logo-text-bottom {
+  color: #ffffff;
 }
 
 .footer-tagline {

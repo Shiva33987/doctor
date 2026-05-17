@@ -16,7 +16,10 @@ const Navbar = () => {
       <div className="navbar-container">
         {/* Logo */}
         <Link to="/" className="navbar-logo">
-          <span className="logo-wordmark">White Coat Network</span>
+          <div className="logo-text-stack">
+            <span className="logo-text-top">WHITE COAT</span>
+            <span className="logo-text-bottom">Stories</span>
+          </div>
         </Link>
 
         {/* Desktop Navigation */}

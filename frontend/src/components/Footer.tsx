@@ -12,7 +12,12 @@ const Footer = () => {
 
           {/* Brand Column */}
           <div className="footer-brand">
-            <div className="footer-logo">White Coat Network</div>
+            <Link to="/" className="footer-logo-link">
+              <div className="footer-logo-text-stack">
+                <span className="footer-logo-text-top">WHITE COAT</span>
+                <span className="footer-logo-text-bottom">Stories</span>
+              </div>
+            </Link>
             <p className="footer-tagline">
               India's foremost intellectual platform for healthcare professionals —
               advancing clinical authority, institutional excellence, and the medical narrative.
